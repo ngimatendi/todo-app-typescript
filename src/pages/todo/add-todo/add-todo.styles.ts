@@ -1,6 +1,6 @@
 import styled from '@emotion/styled';
 
-export const FormParentDiv = styled.div`
+const FormParentDiv = styled.div`
   height: 100vh;
   width: 100vw;
   position: fixed;
@@ -13,7 +13,7 @@ export const FormParentDiv = styled.div`
   backdrop-filter: blur(5px);
 `;
 
-export const FormSecondParentDiv = styled.div`
+const FormSecondParentDiv = styled.div`
   display: flex;
   flex-direction: column;
   justify-content: center;
@@ -25,28 +25,28 @@ export const FormSecondParentDiv = styled.div`
   box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
 `;
 
-export const StyledForm = styled.form`
+const StyledForm = styled.form`
   display: flex;
   flex-direction: column;
   gap: 20px;
 `;
 
-export const FormHeader = styled.h2`
+const FormHeader = styled.h2`
   font-size: 18px;
 `;
 
-export const InputDiv = styled.div`
+const InputDiv = styled.div`
   display: flex;
   flex-direction: row;
   gap: 8px;
   align-items: center;
 `;
 
-export const StyledLabel = styled.label`
+const StyledLabel = styled.label`
   font-size: 12px;
 `;
 
-export const StyledInput = styled.input`
+const StyledInput = styled.input`
   padding: 8px;
   font-size: 12px;
   background-color: none;
@@ -55,14 +55,14 @@ export const StyledInput = styled.input`
   font-family: Source Code Pro, monospace;
 `;
 
-export const ButtonDiv = styled.div`
+const ButtonDiv = styled.div`
   display: flex;
   justify-content: center;
   align-items: center;
   gap: 15px;
 `;
 
-export const CancelButton = styled.button`
+const CancelButton = styled.button`
   font-family: 'Source Code Pro', monospace;
   padding: 10px 30px;
   border: none;
@@ -74,7 +74,7 @@ export const CancelButton = styled.button`
   }
 `;
 
-export const SubmitButton = styled.input`
+const SubmitButton = styled.input`
   font-family: 'Source Code Pro', monospace;
   padding: 10px 30px;
   border: none;
@@ -85,3 +85,16 @@ export const SubmitButton = styled.input`
     color: white;
   }
 `;
+
+export const styles = {
+  FormParentDiv,
+  FormSecondParentDiv,
+  StyledForm,
+  FormHeader,
+  InputDiv,
+  StyledLabel,
+  StyledInput,
+  ButtonDiv,
+  CancelButton,
+  SubmitButton,
+};

@@ -1,6 +1,6 @@
 import styled from '@emotion/styled';
 
-export const ParentDiv = styled.div`
+const ParentDiv = styled.div`
   padding: 0 20px;
   display: flex;
   flex-direction: column;
@@ -9,7 +9,7 @@ export const ParentDiv = styled.div`
   border-radius: 20px;
 `;
 
-export const ContentDiv = styled.div`
+const ContentDiv = styled.div`
   display: flex;
   flex-direction: column;
   justify-content: center;
@@ -17,19 +17,19 @@ export const ContentDiv = styled.div`
   gap: 10px;
 `;
 
-export const HeaderDiv = styled.div`
+const HeaderDiv = styled.div`
   display: flex;
   justify-content: space-between;
   align-items: center;
   width: 100%;
 `;
 
-export const Header = styled.h1`
+const Header = styled.h1`
   font-size: 30px;
   color: white;
 `;
 
-export const AddButton = styled.button`
+const AddButton = styled.button`
   padding: 10px 20px;
   font-size: 15px;
   font-family: 'Source Code Pro', monospace;
@@ -45,3 +45,11 @@ export const AddButton = styled.button`
   align-items: center;
   gap: 5px;
 `;
+
+export const styles = {
+  ParentDiv,
+  ContentDiv,
+  HeaderDiv,
+  Header,
+  AddButton,
+};

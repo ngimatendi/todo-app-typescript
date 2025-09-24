@@ -18,3 +18,18 @@ export interface TodoItemProps {
   handleComplete: (id: number) => void;
   handleUpdate: (id: number, newText: string) => void;
 }
+
+export interface UseLogicProps {
+  id: number;
+  todo: Todo;
+  handleUpdate: (id: number, newText: string) => void;
+}
+
+export interface TodoListUseLogicProps {
+  setTodos: Dispatch<SetStateAction<Todo[]>>;
+}
+
+export interface FormUseLogicProps {
+  onCancel: () => void;
+  setTodos: Dispatch<SetStateAction<Todo[]>>;
+}

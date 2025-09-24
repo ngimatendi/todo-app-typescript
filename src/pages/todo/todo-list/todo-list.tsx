@@ -1,33 +1,18 @@
 import type { FC } from 'react';
-import { ParentDiv, StyledTodoList, TodoListHeading } from '../styles/TodoList';
-import TodoItem from './TodoItem';
-import type { TodoListProps } from '../types/Todo';
+import type { TodoListProps } from '../../../types/Todo';
+import { styles } from './todo-list.styles';
+import TodoItem from '../../../components/common/todo-item/todo-item';
+import useLogic from './todo-list.logic';
 
 const TodoList: FC<TodoListProps> = ({ todos, setTodos }) => {
-  const handleDelete = (id: number): void => {
-    setTodos((prev) => prev.filter((todo) => todo.id !== id));
-  };
-
-  const handleComplete = (id: number): void => {
-    setTodos((prev) =>
-      prev.map((todo) =>
-        todo.id === id ? { ...todo, completed: !todo.completed } : todo
-      )
-    );
-  };
-
-  const handleUpdate = (id: number, newText: string): void => {
-    setTodos((prev) =>
-      prev.map((todo) => (todo.id === id ? { ...todo, text: newText } : todo))
-    );
-  };
+  const { handleDelete, handleComplete, handleUpdate } = useLogic({ setTodos });
 
   return (
-    <ParentDiv>
-      <TodoListHeading>
+    <styles.ParentDiv>
+      <styles.TodoListHeading>
         Tasks to do - {todos.filter((todo) => !todo.completed).length}
-      </TodoListHeading>
-      <StyledTodoList>
+      </styles.TodoListHeading>
+      <styles.StyledTodoList>
         {todos
           .filter((todo) => !todo.completed)
           .map((todo) => (
@@ -40,11 +25,11 @@ const TodoList: FC<TodoListProps> = ({ todos, setTodos }) => {
               handleUpdate={handleUpdate}
             />
           ))}
-      </StyledTodoList>
-      <TodoListHeading>
+      </styles.StyledTodoList>
+      <styles.TodoListHeading>
         Completed - {todos.filter((todo) => todo.completed).length}
-      </TodoListHeading>
-      <StyledTodoList>
+      </styles.TodoListHeading>
+      <styles.StyledTodoList>
         {todos
           .filter((todo) => todo.completed)
           .map((todo) => (
@@ -57,8 +42,8 @@ const TodoList: FC<TodoListProps> = ({ todos, setTodos }) => {
               handleUpdate={handleUpdate}
             />
           ))}
-      </StyledTodoList>
-    </ParentDiv>
+      </styles.StyledTodoList>
+    </styles.ParentDiv>
   );
 };
 
