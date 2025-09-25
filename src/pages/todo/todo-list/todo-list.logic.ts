@@ -1,5 +1,5 @@
 import { useMemo } from 'react';
-import type { TodoListUseLogicProps } from '../../../types/Todo';
+import type { TodoListUseLogicProps } from './todo-list.utils';
 
 export default function useLogic(props: TodoListUseLogicProps) {
   // Props

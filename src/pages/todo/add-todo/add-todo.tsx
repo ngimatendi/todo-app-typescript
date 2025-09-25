@@ -1,7 +1,7 @@
 import type { FC } from 'react';
-import type { AddTodoProps } from '../../../types/Form';
 import { styles } from './add-todo.styles';
 import useLogic from './add-todo.logic';
+import type { AddTodoProps } from './add-todo.utils';
 
 const AddTodo: FC<AddTodoProps> = ({ onCancel, setTodos }) => {
   const { register, handleSubmit, onSubmit, handleCancel } = useLogic({

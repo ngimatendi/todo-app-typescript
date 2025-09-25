@@ -1,9 +1,9 @@
 import { TiTick, TiDelete } from 'react-icons/ti';
 import { MdDeleteForever } from 'react-icons/md';
 import { type ChangeEvent, type FC } from 'react';
-import type { TodoItemProps } from '../../../types/Todo';
 import { styles } from './todo-item.styles';
 import useLogic from './todo-item.logic';
+import type { TodoItemProps } from './todo-item.utils';
 
 const TodoItem: FC<TodoItemProps> = ({
   id,

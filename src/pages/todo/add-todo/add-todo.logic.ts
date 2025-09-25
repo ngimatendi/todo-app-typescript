@@ -1,8 +1,7 @@
 import { useMemo, useCallback } from 'react';
 import { useForm, type SubmitHandler } from 'react-hook-form';
-import type { FormInputs } from '../../../types/Form';
 import { toast } from 'react-toastify';
-import type { FormUseLogicProps } from '../../../types/Todo';
+import type { FormInputs, FormUseLogicProps } from './add-todo.utils';
 
 export default function useLogic(props: FormUseLogicProps) {
   // Props

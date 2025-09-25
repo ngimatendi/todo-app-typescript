@@ -5,7 +5,7 @@ import {
   useState,
   type KeyboardEvent,
 } from 'react';
-import type { UseLogicProps } from '../../../types/Todo';
+import type { UseLogicProps } from './todo-item.utils';
 
 export default function useLogic(props: UseLogicProps) {
   // Props

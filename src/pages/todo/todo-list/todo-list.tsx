@@ -1,8 +1,8 @@
 import type { FC } from 'react';
-import type { TodoListProps } from '../../../types/Todo';
 import { styles } from './todo-list.styles';
 import TodoItem from '../../../components/common/todo-item/todo-item';
 import useLogic from './todo-list.logic';
+import type { TodoListProps } from './todo-list.utils';
 
 const TodoList: FC<TodoListProps> = ({ todos, setTodos }) => {
   const { handleDelete, handleComplete, handleUpdate } = useLogic({ setTodos });
